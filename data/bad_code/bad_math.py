@@ -1,0 +1,22 @@
+import math
+x=16
+y=math.sqrt(x)
+print(y)
+z=math.pow(x,2)
+print(z)
+a=math.sin(x)
+print(a)
+b=math.cos(x)
+print(b)
+c=math.tan(x)
+print(c)
+x=25
+y=math.sqrt(x)
+print(y)
+z=math.pow(x,2)
+print(z)
+x=36
+y=math.sqrt(x)
+print(y)
+z=math.pow(x,3)
+print(z)

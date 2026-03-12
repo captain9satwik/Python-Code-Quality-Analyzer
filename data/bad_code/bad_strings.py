@@ -1,0 +1,21 @@
+s='hello world'
+s1=s.upper()
+print(s1)
+s2=s.lower()
+print(s2)
+s3=s.replace('o','0')
+print(s3)
+s='goodbye world'
+s1=s.upper()
+print(s1)
+s2=s.lower()
+print(s2)
+s3=s.replace('o','0')
+print(s3)
+s='python programming'
+s1=s.upper()
+print(s1)
+s2=s.lower()
+print(s2)
+s3=s.replace('o','0')
+print(s3)

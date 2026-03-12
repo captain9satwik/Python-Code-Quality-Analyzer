@@ -1,0 +1,17 @@
+from datetime import datetime,timedelta
+n=datetime.now()
+print(n)
+f=n+timedelta(days=7)
+print(f)
+p=n-timedelta(days=7)
+print(p)
+f2=n+timedelta(days=30)
+print(f2)
+p2=n-timedelta(days=30)
+print(p2)
+f3=n+timedelta(days=365)
+print(f3)
+p3=n-timedelta(days=365)
+print(p3)
+d=f-p
+print(d.days)
